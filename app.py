@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parent
-DATABASE = Path(os.environ.get("VERLEIH_DB", ROOT / "Verleihsystem_V3.sqlite")).resolve()
+DATABASE = Path(os.environ.get("VERLEIH_DB", ROOT / "Verleihsystem.sqlite")).resolve()
 TOKEN = secrets.token_urlsafe(32)
 ADMIN_CODE = secrets.token_urlsafe(12)
 SESSIONS = set()
